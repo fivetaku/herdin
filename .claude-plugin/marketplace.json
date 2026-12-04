@@ -1,0 +1,7 @@
+{
+  "name": "herdin",
+  "owner": { "name": "fivetaku" },
+  "plugins": [
+    { "name": "herdin", "source": "./", "description": "AI 코딩 세션을 Ovis·Herdr 앱·herdr로 옮겨 이어 열기" }
+  ]
+}

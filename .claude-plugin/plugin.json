@@ -1,0 +1,11 @@
+{
+  "name": "herdin",
+  "version": "0.2.0",
+  "description": "Claude Code·Codex·Paseo·OMO·Grok·agy 세션을 Ovis 앱·Herdr 앱·herdr(터미널)로 옮겨 같은 대화를 이어 연다. herdin:all은 여러 세션을 골라서, herdin:here는 지금 세션 하나만.",
+  "author": { "name": "fivetaku", "url": "https://github.com/fivetaku" },
+  "homepage": "https://github.com/fivetaku/herdin",
+  "repository": "https://github.com/fivetaku/herdin",
+  "license": "MIT",
+  "keywords": ["herdr", "ovis", "session", "resume", "claude-code", "codex", "paseo", "korean"],
+  "types": "./types/index.d.ts"
+}
