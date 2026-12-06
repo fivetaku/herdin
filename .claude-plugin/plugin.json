@@ -1,11 +1,13 @@
 {
   "name": "herdin",
-  "version": "0.2.0",
-  "description": "Claude Code·Codex·Paseo·OMO·Grok·agy 세션을 Ovis 앱·Herdr 앱·herdr(터미널)로 옮겨 같은 대화를 이어 연다. herdin:all은 여러 세션을 골라서, herdin:here는 지금 세션 하나만.",
+  "version": "0.3.0",
+  "description": "Move AI coding sessions (Claude Code, Codex, Paseo, OMO, Grok, agy) into the Ovis app, the Herdr app, or herdr in your terminal and resume the same conversation there. /herdin:here moves the session you are in; /herdin:all picks many sessions at once.",
   "author": { "name": "fivetaku", "url": "https://github.com/fivetaku" },
   "homepage": "https://github.com/fivetaku/herdin",
   "repository": "https://github.com/fivetaku/herdin",
   "license": "MIT",
-  "keywords": ["herdr", "ovis", "session", "resume", "claude-code", "codex", "paseo", "korean"],
-  "types": "./types/index.d.ts"
+  "keywords": ["herdr", "ovis", "session", "resume", "migrate", "claude-code", "codex", "paseo", "mod", "korean"],
+  "skills": "./skills",
+  "types": "./types/index.d.ts",
+  "dependencies": ["gptaku-core"]
 }

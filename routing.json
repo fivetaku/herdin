@@ -1,0 +1,20 @@
+{
+  "routes": [
+    {
+      "skill": "herdin:here",
+      "when": "지금 쓰고 있는 이 세션 하나만 Ovis 앱·Herdr 앱·herdr로 옮겨 이어 열 때",
+      "priority": 30,
+      "keywords": ["이 세션 오비스로", "지금 세션 오비스", "이 세션 herdr", "현재 세션 옮겨", "이거 하나만 오비스", "herdin here", "/herdin:here"],
+      "weak": ["이 세션", "지금 세션", "현재 세션"],
+      "context": ["오비스", "ovis", "herdr", "허더", "옮겨", "보내", "이어서"]
+    },
+    {
+      "skill": "herdin:all",
+      "when": "여러 AI 코딩 세션을 골라 Ovis 앱·Herdr 앱·herdr로 한꺼번에 옮길 때",
+      "priority": 30,
+      "keywords": ["세션들 오비스로", "세션들 herdr로", "세션 다 옮겨", "세션 정리해서 옮겨", "herdin", "허더인", "/herdin:all"],
+      "weak": ["세션들", "진행 중인 세션"],
+      "context": ["오비스", "ovis", "herdr", "허더", "옮겨", "가져와", "모아"]
+    }
+  ]
+}

@@ -31,7 +31,7 @@ TMP_PREFIXES = ("/tmp/", "/private/tmp/", "/private/var/folders/", "/var/folders
 # 에이전트별 이어 열기 명령 틀. {id} 자리에 세션 id가 들어간다. config.json의 "commands"로 바꾼다
 DEFAULT_CMDS = {"claude": "claude --resume {id}", "codex": "codex resume {id}", "omo": "omo --session {id}",
                 "grok": "grok --resume {id}", "agy": "agy --conversation {id}"}
-LEGACY_SUFFIX = {"claude": " --resume {id}", "codex": " resume {id}"}   # {id} 없는 옛 설정값(예: "cct")에 붙인다
+LEGACY_SUFFIX = {"claude": " --resume {id}", "codex": " resume {id}"}   # {id} 없는 옛 설정값(예: "myclaude")에 붙인다
 TERMINALS = {"ghostty": ("Ghostty", "/Applications/Ghostty.app"), "terminal": ("Terminal", "/System/Applications/Utilities/Terminal.app")}
 DEFAULTS = {"target": "ovis", "terminal": "ghostty", "start": "later"}
 WINDOW_HOURS = 24 * 60   # review·apply가 읽는 범위. 핀 고정·실행 중 세션은 이 범위와 관계없이 포함
@@ -620,7 +620,7 @@ class Herdr:
 
 
 def hc_argv(cmd):
-    # hc는 셸 없이 바로 실행한다. 첫 낱말이 PATH의 실행 파일이 아니면(예: zsh 함수 cct) 대화형 zsh로 감싼다.
+    # hc는 셸 없이 바로 실행한다. 첫 낱말이 PATH의 실행 파일이 아니면(예: zsh 함수) 대화형 zsh로 감싼다.
     argv = shlex.split(cmd)
     return argv if which(argv[0]) else ["zsh", "-ic", cmd]
 
@@ -1066,7 +1066,7 @@ def main():
     hr.add_argument("--start", choices=["now", "later"])
     hr.add_argument("--dry-run", action="store_true")
     cp = sub.add_parser("config", help="기본값 보기·바꾸기")
-    cp.add_argument("--set", action="append", metavar="KEY=VALUE", help="target=ovis · terminal=ghostty · start=later · commands.claude='cct --resume {id}'")
+    cp.add_argument("--set", action="append", metavar="KEY=VALUE", help="target=ovis · terminal=ghostty · start=later · commands.claude='claude --resume {id}'")
     a = p.parse_args()
     {"config": cmd_config, "here": cmd_here, "envs": cmd_envs, "scan": cmd_scan, "apply": cmd_apply, "review": cmd_review, "hide": cmd_hide, "whosup": cmd_whosup}[a.cmd](a)
 

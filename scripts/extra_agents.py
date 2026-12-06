@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """herdin 보조 스캐너: OMO(omo)·Grok CLI(grok)·Antigravity CLI(agy)의 로컬 세션 기록을 읽는다.
 
-정본 로직: whosup-public/src/runtime/sessions.mjs (폴더 규칙·실행 중 판정).
+참고 로직: whosup(fivetaku/whosup) src/runtime/sessions.mjs (폴더 규칙·실행 중 판정).
 읽기 전용이다. 쓰기·삭제를 하지 않고 sqlite는 mode=ro uri로 연다. 표준 라이브러리만 쓴다(Python 3.9+).
 
 이어 열 명령은 herdin 쪽에서 만든다(id가 아래 명령에 맞는 값이다 — whosup settings.mjs 기본 틀과 대조함):

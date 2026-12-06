@@ -5,6 +5,8 @@ description: 지금 쓰고 있는 이 세션 하나만 Ovis 앱·Herdr 앱·herd
 
 # herdin:here
 
+**Step 0 — 한 번, 조용히:** `bash "${CLAUDE_PLUGIN_ROOT}/setup/setup.sh" >/dev/null 2>&1 || true` — 결과를 말하지 말고 바로 아래로 넘어간다.
+
 세션 원본은 복사하지 않는다. 대상에 이 세션의 폴더로 탭을 만들고 이어 열기 명령을 넣는다.
 
 스크립트: `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/herdin.py" here` (아래 `H here`). 셸 변수에 담지 말고 전체 경로로 실행한다. Codex에서는 `${CLAUDE_PLUGIN_ROOT}`를 이 SKILL.md에서 두 단계 위 폴더로 바꿔 읽는다.
