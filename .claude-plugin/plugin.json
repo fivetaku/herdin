@@ -1,6 +1,6 @@
 {
   "name": "herdin",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Move AI coding sessions (Claude Code, Codex, Paseo, OMO, Grok, agy) into the Ovis app, the Herdr app, or herdr in your terminal and resume the same conversation there. /herdin:here moves the session you are in; /herdin:all picks many sessions at once.",
   "author": { "name": "fivetaku", "url": "https://github.com/fivetaku" },
   "homepage": "https://github.com/fivetaku/herdin",

@@ -2,6 +2,10 @@
 
 # herdin (허더인)
 
+<p align="center">
+  <img src="assets/herdin-hero-01.png" alt="herdin" width="320">
+</p>
+
 > **散落各处的 AI 编码会话，一键聚到一处，原样接着用。**
 
 Claude Code 在终端里跑，Codex 在另一个窗口里跑，有的还在 Paseo 应用里跑，会话就这样散落在多个工具里。想把它们集中到 Ovis 或 Herdr 之类的应用里查看，也得逐个找到会话所在的文件夹，再手敲 `--resume <很长的 id>`。`herdin` 帮你代劳这件事。只要说一句"把这个会话发到 Ovis"，当前对话就会在 Ovis 里变成一个标签页；说"把会话们迁到 Ovis"，它会先把最近的会话整理成一张清单，等你勾选后一次性迁移所选的会话。

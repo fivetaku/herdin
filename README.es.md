@@ -2,6 +2,10 @@
 
 # herdin (허더인)
 
+<p align="center">
+  <img src="assets/herdin-hero-01.png" alt="herdin" width="320">
+</p>
+
 > **Reúne en un solo lugar tus sesiones de programación con IA dispersas y sigue trabajando donde lo dejaste.**
 
 Si usas Claude Code en la terminal, Codex en otra ventana y alguna sesión más en la app de Paseo, tus sesiones acaban repartidas entre varios entornos. Y aunque quieras juntarlas en una app como Ovis o Herdr, tienes que ir a la carpeta de cada sesión y teclear a mano `--resume <id larguísimo>`. `herdin` se encarga de eso por ti. Con decir "mándame esta sesión a Ovis", la conversación actual aparece como una pestaña en Ovis; y si dices "pasa mis sesiones a Ovis", te muestra una tabla con las sesiones recientes y mueve de una vez solo las que elijas.

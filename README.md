@@ -2,6 +2,10 @@ English | [한국어](README.ko.md) | [中文](README.zh.md) | [日本語](READM
 
 # herdin (허더인)
 
+<p align="center">
+  <img src="assets/herdin-hero-01.png" alt="herdin" width="320">
+</p>
+
 > **Round up your scattered AI coding sessions into one place and keep working right where you left off.**
 
 You run Claude Code in a terminal, Codex in another window, and some sessions in the Paseo app, so your sessions end up spread across several harnesses. Even if you want to gather them in an app like Ovis or Herdr, you have to go to each session's folder and type `--resume <long id>` by hand. `herdin` does that for you. Say "send this session to Ovis" and the current conversation shows up as a tab in Ovis. Say "move my sessions to Ovis" and it shows your recent sessions in a summary table, then moves only the ones you pick, all at once.

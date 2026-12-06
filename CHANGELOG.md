@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.1 — 2026-12-07
+- README 5개 언어에 히어로 이미지(`assets/herdin-hero-01.png`)를 넣었다.
+
 ## 0.3.0 — 2026-12-07
 - **gptaku-plugins에 들어갔다.** 다른 플러그인과 같은 구조로 맞췄다: `/herdin` 명령(`here`·`all`·`config`), `routing.json`(gptaku-core 라우터), 첫 실행 설정(`setup/setup.sh`, 업데이트 알림), README 5개 언어. 자체 마켓 파일은 뺐다 — 설치는 `/plugin install herdin`(gptaku-plugins).
 - 주석·도움말의 개인 별칭 예시를 일반 명령으로 바꿨다.
