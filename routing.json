@@ -6,7 +6,9 @@
       "priority": 30,
       "keywords": ["이 세션 오비스로", "지금 세션 오비스", "이 세션 herdr", "현재 세션 옮겨", "이거 하나만 오비스", "herdin here", "/herdin:here"],
       "weak": ["이 세션", "지금 세션", "현재 세션"],
-      "context": ["오비스", "ovis", "herdr", "허더", "옮겨", "보내", "이어서"]
+      "context": ["오비스", "ovis", "herdr", "허더", "옮겨", "보내", "이어서"],
+      "exclude": ["paseo로", "paseo 로", "paseo 앱", "paseo에 등록", "paseo에 올려", "파세오로", "파세오 앱", "파세오에 등록", "파세오에 올려"],
+      "exclude_override": ["오비스", "ovis", "herdr", "허더", "herdin", "허더인"]
     },
     {
       "skill": "herdin:all",
